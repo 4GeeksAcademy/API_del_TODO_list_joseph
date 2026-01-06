@@ -9,3 +9,28 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.todo-container {
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+    background: gainsboro;
+}
+
+.todo-title {
+    font-size: 2.5;
+    margin-bottom: 30px;
+    color: rgb(16, 16, 195);
+}
+
+.todo-card{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 15px;
+    transition: transform 0.2s;
+}
+.btn-delete {
+ border-radius: 5px;
+}
